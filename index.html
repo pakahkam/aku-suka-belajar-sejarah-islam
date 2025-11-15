@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aku Suka Belajar Sejarah Islam</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Konfigurasi Tailwind untuk warna dan font yang ceria -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-blue': '#4F46E5', // Biru cerah
+                        'secondary-green': '#10B981', // Hijau ceria
+                        'accent-pink': '#EC4899', // Pink manis
+                        'light-yellow': '#FDE047', // Kuning terang
+                        'soft-purple': '#A78BFA', // Ungu lembut
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Gaya tambahan untuk efek riang */
+        body {
+            background-color: #f0fdf4; /* Background hijau muda */
+        }
+        .tab-button.active {
+            transform: translateY(-4px);
+            box-shadow: 0 4px 14px 0 rgba(100, 100, 255, 0.4);
+        }
+        .card-shadow {
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+        .pulsate {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.02); }
+        }
+        .rainbow-text {
+            background: linear-gradient(120deg, #EC4899, #FDE047, #10B981, #4F46E5);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .arabic {
+            font-family: 'Scheherazade New', serif;
+            font-size: 2.2rem;
+            line-height: 1.8;
+        }
+    </style>
+</head>
+<body class="font-sans min-h-screen p-4 md:p-8">
+
+    <div class="max-w-4xl mx-auto bg-white rounded-3xl card-shadow p-6 md:p-10">
+
+        <!-- Header Ceria -->
+        <header class="text-center mb-8">
+            <h1 class="text-4xl md:text-5xl font-extrabold rainbow-text mb-2">
+                Petualangan Sejarah Islam!
+            </h1>
+            <p class="text-xl text-soft-purple font-semibold">
+                Bab V: Aku Suka Belajar Sejarah Islam (Kelas III)
+            </p>
+        </header>
+
+        <!-- Navigasi Tab -->
+        <div class="flex justify-center space-x-2 md:space-x-4 mb-8 p-2 bg-gray-100 rounded-full">
+            <button id="tab-materi" onclick="showTab('materi')" class="tab-button active py-2 px-4 md:px-6 rounded-full text-white font-bold transition-all duration-300 bg-primary-blue hover:bg-indigo-600">
+                🚀 Materi Seru
+            </button>
+            <button id="tab-langkah" onclick="showTab('langkah')" class="tab-button py-2 px-4 md:px-6 rounded-full text-gray-700 font-bold transition-all duration-300 bg-light-yellow hover:bg-yellow-500">
+                🗺️ Langkah Belajar
+            </button>
+            <button id="tab-kuis" onclick="showTab('kuis')" class="tab-button py-2 px-4 md:px-6 rounded-full text-white font-bold transition-all duration-300 bg-secondary-green hover:bg-emerald-600">
+                🏆 Kuis Cerdas (10 Soal)
+            </button>
+        </div>
+
+        <!-- Konten Materi (Visual Representation) - MATERI LENGKAP -->
+        <div id="content-materi" class="tab-content">
+            <h2 class="text-3xl font-bold text-accent-pink mb-4 text-center">
+                Mengenal Masa Sebelum Nabi & Kisah Masa Kecil Rasulullah 
+            </h2>
+            <div class="space-y-6">
+                
+                <!-- Sesi 1: Arab Pra-Islam (Masa Jahiliyah) -->
+                <div class="p-6 bg-primary-blue/10 rounded-2xl border-l-8 border-primary-blue pulsate">
+                    <h3 class="font-extrabold text-2xl text-primary-blue mb-3 flex items-center">
+                        <span class="mr-2 text-3xl">🏜️</span> Arab Pra-Islam (Masa Jahiliyah)
+                    </h3>
+                    <p class="text-lg text-gray-800 mb-4">
+                        Dulu, sebelum Nabi Muhammad SAW lahir, Bangsa Arab hidup di masa yang disebut **Jahiliyah**. Jahiliyah artinya **masa kebodohan** atau kegelapan.
+                    </p>
+                    <ul class="list-disc list-inside space-y-2 text-gray-700 ml-4">
+                        <li>**Agama & Kepercayaan:** Kebanyakan mereka **menyembah Berhala** (patung) yang diletakkan di Ka'bah. Mereka juga menyembah bintang, jin, dan lainnya.</li>
+                        <li>**Kebiasaan Buruk:** Suka berkelahi antar suku, minum minuman keras, dan yang paling sedih, ada yang mengubur bayi perempuan hidup-hidup!</li>
+                        <li>**Kebiasaan Baik:** Tapi mereka juga punya sifat baik, seperti **dermawan**, **menepati janji**, dan ahli dalam bersyair (puisi).</li>
+                    </ul>
+                </div>
+
+                <!-- Sesi 2: Kelahiran Nabi Muhammad SAW -->
+                <div class="p-6 bg-secondary-green/10 rounded-2xl border-l-8 border-secondary-green">
+                    <h3 class="font-extrabold text-2xl text-secondary-green mb-3 flex items-center">
+                        <span class="mr-2 text-3xl">👶</span> Kelahiran Sang Cahaya (Nabi Muhammad SAW)
+                    </h3>
+                    <p class="text-lg text-gray-800 mb-4">
+                        Nabi Muhammad SAW lahir di Kota **Mekah** pada hari **Senin, 12 Rabiul Awal** di tahun yang istimewa, yaitu **Tahun Gajah (571 M)**, karena saat itu ada pasukan bergajah yang ingin menghancurkan Ka'bah.
+                    </p>
+                    <ul class="list-disc list-inside space-y-2 text-gray-700 ml-4">
+                        <li>**Yatim:** Ayah beliau, **Abdullah**, meninggal sebelum Nabi lahir.</li>
+                        <li>**Ibu:** Ibunda beliau bernama **Aminah**.</li>
+                        <li>**Kakek:** Kakek beliau, **Abdul Muthalib**, adalah orang yang merawatnya sejak awal.</li>
+                    </ul>
+                </div>
+
+                <!-- Sesi 3: Masa Kanak-Kanak dan Remaja -->
+                <div class="p-6 bg-accent-pink/10 rounded-2xl border-l-8 border-accent-pink">
+                    <h3 class="font-extrabold text-2xl text-accent-pink mb-3 flex items-center">
+                        <span class="mr-2 text-3xl">💖</span> Masa Kanak-Kanak & Remaja
+                    </h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-gray-800">
+                        <div>
+                            <p class="font-bold mb-1">Pengasuh Awal:</p>
+                            <p>- **Halimah Sa'diyah** (Ibu Susu) mengasuh Nabi selama 4 tahun di pedalaman. </p>
+                            <p>- **Abdul Muthalib** (Kakek) mengasuh setelah ibunda wafat (usia 6 tahun), sampai usia 8 tahun.</p>
+                        </div>
+                        <div>
+                            <p class="font-bold mb-1">Pengasuh Selanjutnya:</p>
+                            <p>- **Abu Thalib** (Paman) merawat Nabi hingga dewasa setelah kakek wafat.</p>
+                            <p class="mt-2 font-bold text-lg">Gelar Mulia:</p>
+                            <p>Karena sangat jujur, Nabi Muhammad mendapat gelar **Al-Amin** (Orang yang Dapat Dipercaya).</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Sesi 4: Ayo Melantunkan Selawat, Sya'ir atau Qasidah (Tambahan) -->
+                <div class="p-6 bg-soft-purple/10 rounded-2xl border-l-8 border-soft-purple">
+                    <h3 class="font-extrabold text-2xl text-soft-purple mb-3 flex items-center">
+                        <span class="mr-2 text-3xl">🎤</span> Selawat, Sya'ir, dan Qasidah
+                    </h3>
+                    <p class="text-lg text-gray-800 mb-4">
+                        Melantunkan **Selawat** adalah salah satu cara kita menunjukkan rasa cinta dan penghormatan kepada Nabi Muhammad SAW. Ini adalah doa yang kita panjatkan kepada Allah untuk Nabi. 
+                    </p>
+                    
+                    <h4 class="font-bold text-xl text-soft-purple mt-4 mb-2">Contoh Selawat Pendek:</h4>
+                    <div class="text-center p-4 bg-white rounded-xl shadow-inner">
+                        <p class="arabic text-right text-gray-900">
+                            صَلَّى اللهُ عَلَى مُحَمَّد
+                        </p>
+                        <p class="text-sm font-semibold text-gray-600 mt-2">
+                            (Shallallahu 'ala Muhammad)
+                        </p>
+                        <p class="text-base text-gray-700 mt-1">
+                            Artinya: Semoga Allah melimpahkan selawat kepada Nabi Muhammad.
+                        </p>
+                    </div>
+
+                    <h4 class="font-bold text-xl text-soft-purple mt-6 mb-2">Apa Bedanya Sya'ir dan Qasidah?</h4>
+                    <ul class="list-disc list-inside space-y-2 text-gray-700 ml-4">
+                        <li>**Sya'ir:** Secara umum adalah bentuk puisi atau lagu. Dalam konteks sejarah Islam, sering berisi pujian atau nasihat.</li>
+                        <li>**Qasidah:** Bentuk seni suara Islam yang biasanya diiringi alat musik rebana. Qasidah yang baik seringkali berisi lirik tentang kisah Nabi atau ajaran agama.</li>
+                    </ul>
+                </div>
+                <!-- Akhir Tambahan Materi Selawat -->
+
+            </div>
+        </div>
+
+        <!-- Konten Langkah Belajar (TIDAK BERUBAH) -->
+        <div id="content-langkah" class="tab-content hidden">
+            <h2 class="text-3xl font-bold text-secondary-green mb-6 text-center">
+                5 Langkah Menjadi Detektif Sejarah Cilik
+            </h2>
+            <ol class="space-y-4">
+                <li class="p-4 rounded-xl bg-secondary-green text-white card-shadow flex items-start">
+                    <span class="text-3xl font-extrabold mr-4 bg-white text-secondary-green px-3 rounded-full">1</span>
+                    <div>
+                        <p class="font-bold text-xl">Baca dengan Hati Senang</p>
+                        <p class="text-sm">Mulailah membaca kisah-kisah di Bab V buku dengan perasaan gembira dan ingin tahu. Anggap seperti membaca cerita petualangan seru!</p>
+                    </div>
+                </li>
+                <li class="p-4 rounded-xl bg-accent-pink text-white card-shadow flex items-start">
+                    <span class="text-3xl font-extrabold mr-4 bg-white text-accent-pink px-3 rounded-full">2</span>
+                    <div>
+                        <p class="font-bold text-xl">Cari Tokoh Utama</p>
+                        <p class="text-sm">Tulis nama-nama tokoh penting (Nabi, Sahabat, Ulama) di buku catatanmu. Kenali sifat-sifat baik mereka.</p>
+                    </div>
+                </li>
+                <li class="p-4 rounded-xl bg-light-yellow text-gray-800 card-shadow flex items-start">
+                    <span class="text-3xl font-extrabold mr-4 bg-white text-light-yellow px-3 rounded-full border border-gray-300">3</span>
+                    <div>
+                        <p class="font-bold text-xl">Pahami Inti Cerita</p>
+                        <p class="text-sm">Apa pelajaran terpenting dari kisah itu? Bagaimana kita bisa mencontohnya dalam kehidupan sehari-hari?</p>
+                    </div>
+                </li>
+                <li class="p-4 rounded-xl bg-soft-purple text-white card-shadow flex items-start">
+                    <span class="text-3xl font-extrabold mr-4 bg-white text-soft-purple px-3 rounded-full">4</span>
+                    <div>
+                        <p class="font-bold text-xl">Bertanya ke Guru atau Orang Tua</p>
+                        <p class="text-sm">Jika ada yang bingung atau ingin tahu lebih banyak, jangan ragu bertanya! Guru dan orang tua adalah sumber sejarah terbaikmu.</p>
+                    </div>
+                </li>
+                <li class="p-4 rounded-xl bg-primary-blue text-white card-shadow flex items-start">
+                    <span class="text-3xl font-extrabold mr-4 bg-white text-primary-blue px-3 rounded-full">5</span>
+                    <div>
+                        <p class="font-bold text-xl">Ulangi dengan Kuis!</p>
+                        <p class="text-sm">Uji pengetahuanmu dengan kuis. Jika salah, itu kesempatan untuk belajar lebih lagi! Semangat!</p>
+                    </div>
+                </li>
+            </ol>
+        </div>
+
+        <!-- Konten Kuis -->
+        <div id="content-kuis" class="tab-content hidden">
+            <h2 class="text-3xl font-bold text-secondary-green mb-6 text-center">
+                Uji Kecerdasanmu! (10 Soal) 🥳
+            </h2>
+
+            <div id="quiz-container" class="space-y-6">
+                <!-- Soal Kuis Akan Muncul di Sini -->
+            </div>
+
+            <div id="quiz-controls" class="mt-8 text-center">
+                <button id="start-quiz-btn" onclick="startQuiz()" class="bg-primary-blue hover:bg-indigo-600 text-white font-bold py-3 px-8 rounded-full transition-transform duration-200 transform hover:scale-105 shadow-lg">
+                    Mulai Kuis Sekarang!
+                </button>
+            </div>
+
+            <div id="quiz-result" class="hidden mt-8 p-6 rounded-2xl text-center card-shadow">
+                <h3 class="text-3xl font-bold text-gray-800 mb-3">Hasil Kuis:</h3>
+                <p id="result-text" class="text-2xl font-extrabold"></p>
+                <p id="result-message" class="mt-2 text-gray-600"></p>
+                <button onclick="startQuiz()" class="mt-4 bg-accent-pink hover:bg-pink-600 text-white font-bold py-2 px-6 rounded-full transition-transform duration-200 transform hover:scale-105">
+                    Coba Lagi!
+                </button>
+            </div>
+
+            <!-- Modal for Rationale/Feedback -->
+            <div id="feedback-modal" class="hidden fixed inset-0 bg-gray-600 bg-opacity-75 flex items-center justify-center p-4 z-50">
+                <div class="bg-white rounded-xl p-6 max-w-sm w-full card-shadow">
+                    <h4 id="feedback-title" class="text-2xl font-bold mb-3"></h4>
+                    <p id="feedback-message" class="mb-4 text-gray-700"></p>
+                    <p id="feedback-rationale" class="text-sm text-primary-blue bg-primary-blue/10 p-2 rounded-lg"></p>
+                    <button onclick="closeModal()" class="mt-4 bg-secondary-green hover:bg-emerald-600 text-white font-bold py-2 px-4 rounded-full">
+                        Lanjut
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Logika JavaScript -->
+    <script>
+        // Data Kuis (10 Soal) - DISESUAIKAN DENGAN MATERI LENGKAP
+        const quizQuestions = [
+            {
+                questionNumber: 1,
+                question: "Masa kehidupan bangsa Arab sebelum kedatangan Islam disebut masa...?",
+                answerOptions: [
+                    { text: "Masa Kemakmuran", rationale: "Masa sebelum Islam, kondisi moral dan spiritual masyarakat tidak baik, sehingga tidak disebut masa kemakmuran.", isCorrect: false },
+                    { text: "Masa Jahiliyah", rationale: "Masa Jahiliyah berarti masa kebodohan atau kegelapan spiritual, merujuk pada kondisi Arab pra-Islam.", isCorrect: true },
+                    { text: "Masa Peradaban", rationale: "Meskipun memiliki budaya sastra, istilah yang digunakan adalah Jahiliyah.", isCorrect: false },
+                    { text: "Masa Kenabian", rationale: "Masa Kenabian dimulai setelah Nabi Muhammad SAW diutus.", isCorrect: false }
+                ],
+                hint: "Pikirkan kata yang berarti 'kebodohan' dalam bahasa Arab."
+            },
+            {
+                questionNumber: 2,
+                question: "Salah satu kepercayaan masyarakat Arab di masa Jahiliyah yang sering dilakukan di Ka'bah adalah menyembah...?",
+                answerOptions: [
+                    { text: "Nabi dan Rasul", rationale: "Mereka menyembah objek, bukan Nabi dan Rasul.", isCorrect: false },
+                    { text: "Matahari dan Bulan", rationale: "Meskipun menyembah bintang, yang paling umum di Ka'bah adalah patung.", isCorrect: false },
+                    { text: "Berhala (Patung)", rationale: "Menyembah Berhala adalah praktik utama mereka, di mana patung-patung diletakkan di dalam dan sekitar Ka'bah.", isCorrect: true },
+                    { text: "Malaikat", rationale: "Mereka menyembah malaikat, tetapi fokus utama di Ka'bah adalah berhala.", isCorrect: false }
+                ],
+                hint: "Benda ini berbentuk patung yang dibuat dari batu atau kayu."
+            },
+            {
+                questionNumber: 3,
+                question: "Sifat baik Bangsa Arab pada masa pra-Islam yang patut kita contoh adalah...?",
+                answerOptions: [
+                    { text: "Senang berkelahi", rationale: "Ini adalah kebiasaan buruk yang harus dihindari.", isCorrect: false },
+                    { text: "Dermawan dan Menepati Janji", rationale: "Kedermawanan dan menepati janji adalah akhlak baik yang diakui dan dipertahankan dalam Islam.", isCorrect: true },
+                    { text: "Suka minum minuman keras", rationale: "Ini adalah kebiasaan buruk yang harus dihindari.", isCorrect: false },
+                    { text: "Mengubur bayi perempuan", rationale: "Ini adalah kebiasaan buruk yang paling kejam.", isCorrect: false }
+                ],
+                hint: "Sifat ini berkaitan dengan kebaikan hati dan kejujuran."
+            },
+            {
+                questionNumber: 4,
+                question: "Nabi Muhammad SAW dilahirkan pada tahun yang istimewa yang disebut Tahun...?",
+                answerOptions: [
+                    { text: "Tahun Unta", rationale: "Nama tahun tersebut tidak berkaitan dengan unta.", isCorrect: false },
+                    { text: "Tahun Gajah", rationale: "Tahun Gajah (Amul Fil) dinamakan demikian karena serangan pasukan Abrahah yang menggunakan gajah untuk menghancurkan Ka'bah.", isCorrect: true },
+                    { text: "Tahun Cahaya", rationale: "Meskipun Nabi membawa cahaya, nama tahunnya adalah Tahun Gajah.", isCorrect: false },
+                    { text: "Tahun Mekah", rationale: "Tahun Gajah lebih spesifik.", isCorrect: false }
+                ],
+                hint: "Peristiwa ini terjadi karena ada pasukan yang ingin menghancurkan Ka'bah."
+            },
+            {
+                questionNumber: 5,
+                question: "Siapakah nama Ayah dan Ibu dari Nabi Muhammad SAW?",
+                answerOptions: [
+                    { text: "Abdul Muthalib dan Halimah", rationale: "Abdul Muthalib adalah kakek dan Halimah adalah ibu susu.", isCorrect: false },
+                    { text: "Abu Thalib dan Khadijah", rationale: "Abu Thalib adalah paman dan Khadijah adalah istri Nabi.", isCorrect: false },
+                    { text: "Abdullah dan Aminah", rationale: "Ayah Nabi adalah Abdullah, dan Ibu Nabi adalah Aminah.", isCorrect: true },
+                    { text: "Abu Lahab dan Aminah", rationale: "Abu Lahab adalah paman yang menentang Nabi.", isCorrect: false }
+                ],
+                hint: "Ayah Nabi meninggal sebelum beliau lahir."
+            },
+            {
+                questionNumber: 6,
+                question: "Siapakah nama ibu susu yang merawat Nabi Muhammad SAW saat bayi di pedalaman?",
+                answerOptions: [
+                    { text: "Khadijah", rationale: "Khadijah adalah istri Nabi.", isCorrect: false },
+                    { text: "Fatimah", rationale: "Fatimah adalah putri Nabi.", isCorrect: false },
+                    { text: "Halimah Sa'diyah", rationale: "Halimah Sa'diyah adalah ibu susu Nabi yang mengasuhnya di perkampungan Badui.", isCorrect: true },
+                    { text: "Asiyah", rationale: "Asiyah adalah istri Firaun yang beriman.", isCorrect: false }
+                ],
+                hint: "Nama beliau dikenal karena keberkahan yang didapatkan keluarganya setelah merawat Nabi."
+            },
+            {
+                questionNumber: 7,
+                question: "Setelah Ibunda Aminah wafat, siapakah yang mengasuh Nabi Muhammad SAW dari usia 6 hingga 8 tahun?",
+                answerOptions: [
+                    { text: "Paman Abu Thalib", rationale: "Abu Thalib mengasuh Nabi setelah kakeknya wafat.", isCorrect: false },
+                    { text: "Ibu Susu Halimah", rationale: "Halimah mengasuh Nabi saat bayi.", isCorrect: false },
+                    { text: "Kakek Abdul Muthalib", rationale: "Kakeknya yang mengasuh Nabi dari usia 6 hingga 8 tahun setelah ibunya wafat.", isCorrect: true },
+                    { text: "Saudara Ibunya", rationale: "Pengasuhan utama dipegang oleh kakek dan pamannya.", isCorrect: false }
+                ],
+                hint: "Tokoh ini adalah kepala suku Quraisy yang sangat dihormati."
+            },
+            {
+                questionNumber: 8,
+                question: "Gelar apakah yang diberikan oleh penduduk Mekah kepada Nabi Muhammad SAW karena sifatnya yang sangat jujur dan amanah?",
+                answerOptions: [
+                    { text: "As-Shiddiq", rationale: "As-Shiddiq adalah gelar untuk Abu Bakar.", isCorrect: false },
+                    { text: "Al-Amin", rationale: "Al-Amin berarti 'orang yang dapat dipercaya', gelar yang diberikan penduduk Mekah kepada Nabi.", isCorrect: true },
+                    { text: "Al-Faruq", rationale: "Al-Faruq adalah gelar untuk Umar bin Khattab.", isCorrect: false },
+                    { text: "Abu Qasim", rationale: "Abu Qasim adalah kunyah atau sebutan kehormatan Nabi.", isCorrect: false }
+                ],
+                hint: "Gelar ini berarti 'orang yang dapat dipercaya'."
+            },
+            {
+                questionNumber: 9,
+                question: "Melantunkan selawat kepada Nabi Muhammad SAW merupakan cara kita untuk...",
+                answerOptions: [
+                    { text: "Menghafal Al-Qur'an", rationale: "Selawat adalah bentuk pujian dan doa untuk Nabi, berbeda dengan menghafal Al-Qur'an.", isCorrect: false },
+                    { text: "Menghormati dan Mendoakan Beliau", rationale: "Selawat adalah bentuk kecintaan, penghormatan, dan doa agar Nabi mendapat rahmat dari Allah SWT.", isCorrect: true },
+                    { text: "Mendapatkan pahala puasa", rationale: "Selawat mendapatkan pahala, tetapi tujuan utamanya adalah penghormatan kepada Nabi.", isCorrect: false },
+                    { text: "Mendapat gelar Al-Amin", rationale: "Gelar Al-Amin didapatkan oleh Nabi karena kejujurannya.", isCorrect: false }
+                ],
+                hint: "Pikirkan hubungan kita sebagai umat dengan Nabi kita."
+            },
+            {
+                questionNumber: 10,
+                question: "Apa nama bentuk seni suara Islam yang biasanya diiringi rebana dan berisi lirik tentang kisah Nabi atau ajaran agama?",
+                answerOptions: [
+                    { text: "Nasyid", rationale: "Nasyid adalah bentuk lagu Islam secara umum, Qasidah lebih spesifik dengan rebana.", isCorrect: false },
+                    { text: "Sya'ir", rationale: "Sya'ir adalah puisi, bukan seni suara yang diiringi rebana.", isCorrect: false },
+                    { text: "Qasidah", rationale: "Qasidah adalah bentuk seni suara Islam yang khas, sering diiringi alat musik rebana.", isCorrect: true },
+                    { text: "Marawis", rationale: "Marawis adalah jenis musik, Qasidah adalah nama bentuk lagunya.", isCorrect: false }
+                ],
+                hint: "Bentuk seni ini sering dilombakan dalam acara-acara Islami."
+            }
+        ];
+
+        let currentQuestionIndex = 0;
+        let score = 0;
+        let userAnswers = [];
+        let isQuizActive = false;
+        const quizContainer = document.getElementById('quiz-container');
+        const startQuizBtn = document.getElementById('start-quiz-btn');
+        const quizResultDiv = document.getElementById('quiz-result');
+        const resultText = document.getElementById('result-text');
+        const resultMessage = document.getElementById('result-message');
+        const feedbackModal = document.getElementById('feedback-modal');
+        const feedbackTitle = document.getElementById('feedback-title');
+        const feedbackMessage = document.getElementById('feedback-message');
+        const feedbackRationale = document.getElementById('feedback-rationale');
+
+        // Fungsi untuk menampilkan tab
+        function showTab(tabId) {
+            document.querySelectorAll('.tab-content').forEach(content => {
+                content.classList.add('hidden');
+            });
+            document.querySelectorAll('.tab-button').forEach(button => {
+                button.classList.remove('active', 'bg-primary-blue', 'text-white', 'bg-secondary-green', 'hover:bg-indigo-600', 'hover:bg-emerald-600');
+                if (button.id === 'tab-materi' || button.id === 'tab-kuis') {
+                    button.classList.add('bg-light-yellow', 'text-gray-700', 'hover:bg-yellow-500');
+                } else {
+                    button.classList.add('bg-light-yellow', 'text-gray-700', 'hover:bg-yellow-500');
+                }
+            });
+
+            document.getElementById(`content-${tabId}`).classList.remove('hidden');
+            const activeTab = document.getElementById(`tab-${tabId}`);
+            if (tabId === 'materi') {
+                activeTab.classList.remove('bg-light-yellow', 'text-gray-700', 'hover:bg-yellow-500');
+                activeTab.classList.add('active', 'bg-primary-blue', 'text-white', 'hover:bg-indigo-600');
+            } else if (tabId === 'langkah') {
+                activeTab.classList.remove('bg-light-yellow', 'text-gray-700', 'hover:bg-yellow-500');
+                activeTab.classList.add('active', 'bg-secondary-green', 'text-white', 'hover:bg-emerald-600');
+            } else if (tabId === 'kuis') {
+                activeTab.classList.remove('bg-light-yellow', 'text-gray-700', 'hover:bg-yellow-500');
+                activeTab.classList.add('active', 'bg-secondary-green', 'text-white', 'hover:bg-emerald-600');
+            }
+        }
+
+        // Fungsi untuk memulai kuis
+        function startQuiz() {
+            currentQuestionIndex = 0;
+            score = 0;
+            userAnswers = [];
+            isQuizActive = true;
+            quizContainer.innerHTML = '';
+            startQuizBtn.classList.add('hidden');
+            document.getElementById('quiz-controls').classList.remove('hidden');
+            quizResultDiv.classList.add('hidden');
+            loadQuestion();
+        }
+
+        // Fungsi untuk memuat soal
+        function loadQuestion() {
+            if (currentQuestionIndex >= quizQuestions.length) {
+                showResults();
+                return;
+            }
+
+            const q = quizQuestions[currentQuestionIndex];
+            const colors = ['bg-primary-blue', 'bg-secondary-green', 'bg-accent-pink', 'bg-soft-purple', 'bg-light-yellow'];
+            const color = colors[currentQuestionIndex % colors.length];
+
+            const questionHtml = `
+                <div id="q-${q.questionNumber}" class="p-6 rounded-2xl ${color.replace('bg-', 'border-')} border-4 border-dashed card-shadow">
+                    <p class="text-lg font-bold text-gray-800 mb-4">Soal ${q.questionNumber} dari 10:</p>
+                    <p class="text-2xl font-semibold text-gray-900 mb-6">${q.question}</p>
+                    <div class="space-y-3" id="options-${q.questionNumber}">
+                        ${q.answerOptions.map((option, index) => `
+                            <button onclick="selectAnswer(${index})"
+                                class="w-full text-left p-3 rounded-lg bg-white border border-gray-300 hover:bg-gray-100 transition-all duration-150 transform hover:scale-[1.01] text-gray-700 shadow-sm option-button"
+                                data-question="${q.questionNumber}">
+                                <span class="font-bold text-lg">${String.fromCharCode(65 + index)}.</span> ${option.text}
+                            </button>
+                        `).join('')}
+                    </div>
+                    <div class="mt-4 text-center">
+                        <button onclick="showHint(${q.questionNumber - 1})" class="text-sm text-primary-blue font-semibold hover:text-indigo-700 transition duration-150">
+                            🤔 Perlu Petunjuk?
+                        </button>
+                    </div>
+                </div>
+            `;
+            quizContainer.innerHTML = questionHtml;
+        }
+
+        // Fungsi untuk menampilkan petunjuk
+        function showHint(qIndex) {
+            const hint = quizQuestions[qIndex].hint;
+            feedbackTitle.textContent = "Petunjuk Cerdas! 💡";
+            feedbackMessage.textContent = hint;
+            feedbackRationale.classList.add('hidden');
+            feedbackModal.classList.remove('hidden');
+        }
+
+        // Fungsi memilih jawaban
+        function selectAnswer(selectedIndex) {
+            if (!isQuizActive) return;
+
+            const q = quizQuestions[currentQuestionIndex];
+            const selectedOption = q.answerOptions[selectedIndex];
+            userAnswers.push({ question: q.question, selectedText: selectedOption.text, isCorrect: selectedOption.isCorrect });
+
+            const optionsDiv = document.getElementById(`options-${q.questionNumber}`);
+            optionsDiv.querySelectorAll('.option-button').forEach((btn, index) => {
+                btn.disabled = true; // Nonaktifkan semua tombol
+                if (index === selectedIndex) {
+                    // Beri highlight pada pilihan yang dipilih
+                    btn.classList.add('ring-4', selectedOption.isCorrect ? 'ring-secondary-green/50' : 'ring-accent-pink/50');
+                    btn.classList.remove('hover:bg-gray-100');
+                }
+            });
+
+            if (selectedOption.isCorrect) {
+                score++;
+                feedbackTitle.textContent = "🥳 Hebat! Jawaban Benar!";
+                feedbackMessage.textContent = "Kamu benar! Itu adalah pengetahuan penting tentang Sejarah Islam.";
+                feedbackRationale.textContent = `Penjelasan: ${selectedOption.rationale}`;
+                feedbackRationale.classList.remove('hidden');
+                document.querySelector(`#options-${q.questionNumber} button:nth-child(${selectedIndex + 1})`).classList.add('bg-secondary-green', 'text-white');
+            } else {
+                feedbackTitle.textContent = "😭 Hampir Tepat! Jawaban Salah.";
+                feedbackMessage.textContent = "Tidak apa-apa, setiap kesalahan adalah kesempatan belajar!";
+                feedbackRationale.textContent = `Penjelasan: ${selectedOption.rationale}`;
+                feedbackRationale.classList.remove('hidden');
+                document.querySelector(`#options-${q.questionNumber} button:nth-child(${selectedIndex + 1})`).classList.add('bg-accent-pink', 'text-white');
+                // Tampilkan jawaban yang benar
+                const correctAnswerIndex = q.answerOptions.findIndex(opt => opt.isCorrect);
+                document.querySelector(`#options-${q.questionNumber} button:nth-child(${correctAnswerIndex + 1})`).classList.add('bg-secondary-green', 'text-white', 'border-4', 'border-secondary-green');
+            }
+
+            feedbackModal.classList.remove('hidden');
+        }
+
+        // Fungsi menutup modal dan lanjut ke soal berikutnya
+        function closeModal() {
+            feedbackModal.classList.add('hidden');
+            currentQuestionIndex++;
+            loadQuestion();
+        }
+
+        // Fungsi untuk menampilkan hasil kuis
+        function showResults() {
+            isQuizActive = false;
+            quizContainer.innerHTML = '';
+            document.getElementById('quiz-controls').classList.add('hidden');
+            quizResultDiv.classList.remove('hidden');
+
+            const percentage = (score / quizQuestions.length) * 100;
+            resultText.textContent = `${score} dari ${quizQuestions.length}`;
+
+            if (score === quizQuestions.length) {
+                resultText.classList.remove('text-accent-pink', 'text-light-yellow/80');
+                resultText.classList.add('text-secondary-green');
+                resultMessage.textContent = "🎉 LUAR BIASA! Kamu menguasai Bab V dengan sangat baik. Kamu memang detektif sejarah cilik!";
+            } else if (score >= quizQuestions.length * 0.7) {
+                resultText.classList.remove('text-accent-pink', 'text-secondary-green');
+                resultText.classList.add('text-primary-blue');
+                resultMessage.textContent = "👍 Bagus! Pemahamanmu sudah sangat baik. Coba lagi untuk skor sempurna 100%!";
+            } else if (score >= quizQuestions.length / 2) {
+                resultText.classList.remove('text-accent-pink', 'text-secondary-green');
+                resultText.classList.add('text-light-yellow/80');
+                resultMessage.textContent = "😊 Pertahankan! Kamu sudah memahami separuh materi. Baca kembali bagian 'Materi Seru' sebelum mencoba kuis lagi!";
+            } else {
+                resultText.classList.remove('text-secondary-green', 'text-light-yellow/80');
+                resultText.classList.add('text-accent-pink');
+                resultMessage.textContent = "🤗 Tetap semangat! Mari kita ulangi belajar di bagian 'Materi Seru' dan 'Langkah Belajar' agar pemahamanmu semakin kuat!";
+            }
+        }
+
+        // Inisialisasi: Tampilkan tab materi saat pertama kali dimuat
+        window.onload = () => {
+            showTab('materi');
+            document.getElementById('start-quiz-btn').classList.remove('hidden'); // Pastikan tombol mulai kuis terlihat di tab kuis
+        };
+
+    </script>
+</body>
+</html>
